@@ -1,0 +1,46 @@
+<!-- Student Object -->
+<students>
+    <student>
+        <FirstName>Mani</FirstName>
+        <LastName>Sri</LastName>
+        <Email>mani.sri@example.com</Email>
+        <DateOfBirth>1990-01-01</DateOfBirth>
+
+        <Addresses>
+            <PermAddress>
+                <Street>123 Main St</Street>
+                <City>Hyderabad</City>
+                <State>Telangana</State>
+                <PostalCode>500001</PostalCode>
+            </PermAddress>
+            <CurrentAddress>
+                <Street>456 Elm St</Street>
+                <City>Hyderabad</City>
+                <State>Telangana</State>
+                <PostalCode>500002</PostalCode>
+            </CurrentAddress>
+        </Addresses>
+    </student>
+
+    <student>
+        <FirstName>Priyanka</FirstName>
+        <LastName>Sri</LastName>
+        <Email>priyanka.sri@example.com</Email>
+        <DateOfBirth>1991-01-01</DateOfBirth>
+
+        <Addresses>
+            <PermAddress>
+                <Street>123 Main St</Street>
+                <City>Hyderabad</City>
+                <State>Telangana</State>
+                <PostalCode>500001</PostalCode>
+            </PermAddress>
+            <CurrentAddress>
+                <Street>456 Elm St</Street>
+                <City>Hyderabad</City>
+                <State>Telangana</State>
+                <PostalCode>500002</PostalCode>
+            </CurrentAddress>
+        </Addresses>
+    </student>
+</students>

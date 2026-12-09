@@ -1,0 +1,36 @@
+- name: "Manisri"
+  age: 30
+  gender: "Female"
+  city: "Bangalore"
+  mobile: 1234567890
+  addresses:
+  - street: "123 Main St"
+    city: "Bangalore"
+    state: "Karnataka"
+    zip: 560001
+    type: "permanent"
+
+  - street: "456 Elm St"
+    city: "Bangalore"
+    state: "Karnataka"
+    zip: 560002
+    type: "current"
+
+
+- name: "priyanka"
+  age: 32
+  gender: "Female"
+  city: "Bangalore"
+  mobile: 1234567890
+  addresses:
+  - street: "1273 Main St"
+    city: "Bangalore"
+    state: "Karnataka"
+    zip: 560001
+    type: "permanent"
+
+  - street: "456 Elm St"
+    city: "Bangalore"
+    state: "Karnataka"
+    zip: 560002
+    type: "current"

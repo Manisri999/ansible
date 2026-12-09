@@ -1,0 +1,50 @@
+{
+    "students": [
+        {
+            "firstName": "Mani",
+            "lastName": "Srilakshmi",
+            "age": 30,
+            "addresses": [
+                {
+                    "type": "Permanent",
+                    "streetAddress": "1234 Main Street",
+                    "city": "Anytown",
+                    "state": "CA",
+                    "postalCode": "12345"
+                },
+                {
+                    "type": "Temporary",
+                    "streetAddress": "5678 Elm Street",
+                    "city": "Othertown",
+                    "state": "NY",
+                    "postalCode": "67890"
+                }
+
+            ],
+            "skills": ["Java", "Python", "JavaScript"]
+        },
+        {
+                "firstName": "Mani",
+                "lastName": "Srilakshmi",
+                "age": 30,
+                "addresses": [
+                    {
+                        "type": "Permanent",
+                        "streetAddress": "1234 Main Street",
+                        "city": "Anytown",
+                        "state": "CA",
+                        "postalCode": "12345"
+                    },
+                    {
+                        "type": "Temporary",
+                        "streetAddress": "5678 Elm Street",
+                        "city": "Othertown",
+                        "state": "NY",
+                        "postalCode": "67890"
+                    }
+
+                ],
+                "skills": ["Java", "Python", "JavaScript"]
+        }
+    ]
+}
