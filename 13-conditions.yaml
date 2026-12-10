@@ -2,7 +2,7 @@
   hosts: local
   connection: local
   vars:
-    No_of_sessions: 5
+    No_of_sessions: 7
   tasks:
     - name: check if number is less than 10
       ansible.builtin.debug:
