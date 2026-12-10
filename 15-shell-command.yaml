@@ -1,0 +1,21 @@
+# ansible.builtin.command vs ansible.builtin.shell
+
+# cmd
+# simple cmds you can execute
+# you can't get complete shell environment of remote machine. more secure than shell module.
+# >, | redirection operators will not work here.
+
+
+# shell
+# you will get entire shell environment
+# less secure than command module
+# you will get entire shell environment of remote machine.
+# > | works here, so you can use pipes and redirection operators.
+
+- name: ansible.builtin.command vs ansible.builtin.shell
+  hosts: local
+  connection: local
+  tasks:
+    - name: command module
+      ansible.builtin.command: cat /etc/passwd | grep root
+      register: result
