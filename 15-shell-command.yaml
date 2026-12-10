@@ -23,3 +23,11 @@
     - name: print users_output
       ansible.builtin.debug:
         msg: "{{ users_output }}"
+    
+    - name: command module
+      ansible.builtin.shell: ls -ltr > files.txt
+      register: files_output
+
+    - name: print files_output
+      ansible.builtin.debug:
+        msg: "{{ files_output }}"
