@@ -7,7 +7,7 @@
   vars:
     topics: linux, ansible, aws, devops
   tags:
-    name: ansible
+    Name: ansible
     project: roboshop
     component: catalogue
   tasks:
