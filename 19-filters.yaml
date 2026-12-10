@@ -1,0 +1,10 @@
+# filters
+# VAR_NAME | FILTER_NAME
+
+- name: demo on filters
+  hosts: local
+  connection: local
+  tasks:
+    - name: greeting message
+      ansible.builtin.debug:
+        msg: "Hi Manisri, {{ GREETING | default('Good Morning') }}"

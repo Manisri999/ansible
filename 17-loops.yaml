@@ -5,10 +5,10 @@
   tasks:
     - name: install packages
       ansible.builtin.package:
-        name: "{{ item }}"
-        state: present
-      loop: 
-       - git
-       - vim
-       - tree 
+        name: "{{ item.name }}"
+        state: "{{ item.state }}"
+      loop: # list of dictionaries
+       - { name: "git", state: "absent" } # map/dict
+       - { name: "vim", state: "present" }
+       - { name: "tree", state: "present" }
        
