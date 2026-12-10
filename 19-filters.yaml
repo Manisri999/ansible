@@ -39,7 +39,7 @@
       ansible.builtin.debug:
         msg: "Tags: {{ tagsMap | dict2items }}"
 
-    - name : convert map to list
+    - name : convert list to map
       ansible.builtin.debug:
         msg: "Tags: {{ tagsList | items2dict }}"
 
