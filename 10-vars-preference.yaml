@@ -5,10 +5,10 @@
     NAME: "Ansible from PLAY"
   # vars_files:
   #   - course.yaml
-  vars_prompt:
-    - name: "NAME"
-      prompt: "Enter your name"
-      private: no
+  # vars_prompt:
+  #   - name: "NAME"
+  #     prompt: "Enter your name"
+  #     private: no
   tasks:
     - name: print name
       # vars:
@@ -19,4 +19,5 @@
 # highest preference is for args
 # second highest preference is for task level variables
 # third highest preference is for file level variables
-# fourth highest preference is for inventory variables
+# fourth highest preference is for prompt variables
+
