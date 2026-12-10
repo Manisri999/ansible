@@ -6,10 +6,26 @@
   connection: local
   vars:
     topics: linux, ansible, aws, devops
-    tagsList:
+    tagsMap:
       Name: ansible
       project: roboshop
       component: catalogue
+    tagsList: [
+      {
+        "key": "name",
+        "value": "ansible"
+      },
+      {
+        "key": "proj",
+        "value": "roboshop"
+      },
+      {
+        "key": "component",
+        "value": "cart"
+      },
+
+    ]
+
   tasks:
     - name: greeting message
       ansible.builtin.debug:
@@ -21,4 +37,10 @@
 
     - name : convert map to list
       ansible.builtin.debug:
-        msg: "Tags: {{ tagsList | dict2items }}"
+        msg: "Tags: {{ tagsMap | dict2items }}"
+
+    - name : convert map to list
+      ansible.builtin.debug:
+        msg: "Tags: {{ tagsList | items2dict }}"
+
+    
