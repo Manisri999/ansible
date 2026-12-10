@@ -1,8 +1,8 @@
 - name: varaible preference
   hosts: local
   connection: local
-  vars:
-    NAME: "Ansible from PLAY"
+  # vars:
+  #   NAME: "Ansible from PLAY"
   # vars_files:
   #   - course.yaml
   # vars_prompt:
@@ -20,4 +20,6 @@
 # second highest preference is for task level variables
 # third highest preference is for file level variables
 # fourth highest preference is for prompt variables
+# fifth highest preference is for play level variables
+# sixth highest preference is for inventory level variables
 
