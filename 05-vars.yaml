@@ -1,4 +1,4 @@
-- name: play level variables
+- name: task level variables
   hosts: web
   connection: local
   vars:
