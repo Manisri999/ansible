@@ -2,10 +2,14 @@
   hosts: web
   connection: local
   vars_prompt:
-    USERNAME: "Enter the username"
-    PASSWORD: "Enter the password"
+    - name: "username"
+      prompt: "Enter your username"
+      private: no
+    - name: "password"
+      prompt: "Enter your password"
+      private: yes
   tasks:
     - name: print username and password
       ansible.builtin.debug:
-        msg: "Username: {{ USERNAME }}, Password: {{ PASSWORD }}" 
+        msg: "Username: {{ username }}, Password: {{ password }}" 
         
