@@ -17,5 +17,9 @@
   connection: local
   tasks:
     - name: command module
-      ansible.builtin.command: cat /etc/passwd | grep root
-      register: result
+      ansible.builtin.shell: cat /etc/passwd | grep root
+      register: users_output
+
+    - name: print users_output
+      ansible.builtin.debug:
+        msg: "{{ users_output }}"
