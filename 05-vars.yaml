@@ -1,0 +1,13 @@
+- name: play level variables
+  hosts: web
+  connection: local
+  vars:
+    COURSE_NAME: "DevOps"
+    DURATION: "6 Months"
+    TRAINER: "Manisri"
+  tasks:
+    - name: print variables
+      vars:
+        COURSE_NAME: "AWS"
+      ansible.builtin.debug:
+        msg: "Course: {{ COURSE_NAME }}, Duration: {{ DURATION }}, Trainer: {{ TRAINER }}"
