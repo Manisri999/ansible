@@ -7,7 +7,7 @@
   vars:
     topics: linux, ansible, aws, devops
     course: "Devops with ansible"
-    myIP: "246.567.890.287"
+    myIP: "192.23.89.123"
     tagsMap:
       Name: ansible
       project: roboshop
