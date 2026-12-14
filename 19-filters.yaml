@@ -6,6 +6,7 @@
   connection: local
   vars:
     topics: linux, ansible, aws, devops
+    course: "Devops with ansible"
     tagsMap:
       Name: ansible
       project: roboshop
@@ -51,3 +52,12 @@
     - name: convert YAML to JSON
       ansible.builtin.debug:
         msg: "{{student_yaml | to_nice_json }}"
+
+    - name: convert to upper case
+      ansible.builtin.debug:
+        msg:"{{ course | upper }}"
+
+    - name: convert to lower case
+      ansible.builtin.debug:
+        msg:"{{ course | lower }}"
+
