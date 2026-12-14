@@ -7,6 +7,7 @@
   vars:
     topics: linux, ansible, aws, devops
     course: "Devops with ansible"
+    myIP: "246.567.890.287"
     tagsMap:
       Name: ansible
       project: roboshop
@@ -60,4 +61,9 @@
     - name: convert to lower case
       ansible.builtin.debug:
         msg: "{{ course | lower }}"
+
+    - name: chekipv4
+      ansible.builtin.debug:
+        msg: "{{ myIp | ansible.utils.ipv4 }}"
+
 
