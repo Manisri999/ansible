@@ -1,0 +1,11 @@
+- name: demo on errorhandling
+  hosts: local
+  connection: local
+  tasks:
+  - name: check user exist or not
+    ansible.builtin.command: id roboshop
+    register: user_output
+
+  - name: print the ooutput
+    ansible.builtin.debug:
+      msg:"{{ user_output }}"
